@@ -1,0 +1,16 @@
+# KedyPlugin Ayarları (Spigot 1.21.11)
+# Kedi yüksekliği: 16 voksel * voxel-scale
+# Oyuncu boyu ~1.8 blok -> 16 * 0.45 = 7.2 blok (oyuncunun tam 4 katı!)
+voxel-scale: 0.45
+
+# Kedinin oyuncunun etrafında dolanma mesafesi (blok)
+orbit-radius: 5.5
+
+# Dönüş hızı (düşük değer = daha sakin, yüksek = daha hareketli)
+orbit-speed: 0.055
+
+# Kalp ve parıltı efektleri
+particles: true
+
+# Tatlı miyavlama ve mırlama sesleri
+sounds: true
